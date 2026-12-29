@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>MackPack — The Everyday Kit</title><link rel=icon href=mackypack.webp><link rel=stylesheet href=style.css><script src=kit.js></script><script defer src=store.js></script></head>
+<body><header><button id=menu aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M2 8H22M2 16H22"/></svg></button><a class=brand href="#home"><img src=mackypack.webp alt="">MackPack</a><div class=actions><button class=shop>Shop Now</button><button id=cart aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 14H3zM8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg><span hidden></span></button></div></header>
+<main id=home>
+<section class=hero>
+<div class=copy><div class=kicker><i></i>The Everyday Kit</div><h1>Dad can’t <br>always ride <br>shotgun.</h1><p>Our dad built MackPack for the seven of us. It’s a kit to keep in the car or take along when we travel, so he can worry a little less.</p><button class=shop>Shop the kit · $79.99</button><button id=open>See inside</button></div>
+<div class=stage><iframe src=pack.html title="Interactive 3D MackPack" allowfullscreen></iframe><button id=expand aria-label="Expand viewer"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button><div class=hint><svg viewBox="0 0 26 26"><path d="M5 17C-6 8 30 6 24 15q-2 4-14 4l3-3m-3 3 3 3M13 4v8"/></svg>Drag to rotate</div></div>
+</section>
+<div class=strip><span><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="M12 4v16M5 10h4m6 3h4"/></svg>Opens flat</span><span><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>4 removable pouches</span><span><svg viewBox="0 0 24 24"><path d="M4 3h16v14l-8 5-8-5zM4 8h16m-4-5v5"/></svg>Front zip pocket</span></div>
+<section id=inside><div class=kicker>Inside <span style="text-transform:none">MackPack</span></div><h2>What’s in the pack?</h2><p>Pick a pouch to see the full list.</p><div id=gear></div></section>
+<section id=choose><div class=product><img data-shot="4" alt="Black MackPack with front zipper and orange MackPack bobcat patch"></div><div><div class=kicker>Coming soon</div><h2>The Everyday Kit</h2><p>One black organizer with four removable pouches for first aid, quick repairs, everyday errands and emergencies.</p><strong class=price>$79.99</strong>
+<button id=add>Add to bag</button><small>Product preview. Final layout and fit may change. Orders aren’t open yet.</small></div></section>
+<section id=story aria-labelledby=story-title>
+<div class=storymark><img src=mackypack.webp alt="Mackay, the bobcat behind our logo"><div class=kicker>Morgan, Utah</div></div>
+<div><div class=kicker>Our story</div><h2 id=story-title>Seven kids and a bobcat.</h2>
+<p>When one of us heads out on a trip, Dad wants to know we’ll be safe. He can’t be there every time we need a flashlight on a dark road or a bandage at a rest stop. So he put together a kit we could take with us.</p>
+<p>The bobcat on the front is part of our family story, too. Our grandpa on Mom’s side had a pet bobcat named Mackay right here in Morgan, Utah. That’s where MackPack got its name.</p></div>
+</section>
+<section id=faq><div><div class=kicker>FAQ</div><h2>Good to know.</h2></div><div>
+<details><summary>What’s included in the kit?</summary><p>The proposed kit includes the outer pack and all 22 types of supplies shown above, organized into four removable pouches.</p></details>
+<details><summary>How do I find what I need?</summary><p>Look for red for first aid, orange for repairs, white for everyday items and green for emergency supplies. Each pouch also has a name and an icon.</p></details>
+<details><summary>Can I reach anything without opening it?</summary><p>The front pocket has its own zipper. Use it for small items like a parking ticket or spare cash.</p></details>
+<details><summary>When can I order?</summary><p>The kit is in development. You can explore the proposed contents and preview your bag here. We aren’t taking orders or payments yet.</p></details>
+</div></section></main>
+<footer><a class=brand href="#home"><img src=mackypack.webp alt="">MackPack</a><a href="#inside">What’s inside</a><a href="#choose">Shop</a><a href="#story">Our story</a><a href="#faq">FAQ</a></footer>
+<dialog id=links><button class=close aria-label="Close menu">×</button><a href="#home">The pack</a><a href="#inside">What’s inside</a><a href="#choose">Shop MackPack</a><a href="#story">Our story</a><a href="#faq">FAQ</a></dialog>
+<dialog id=bag><button class=close aria-label="Close bag">×</button><h2>Your bag</h2><div id=lines></div><button class=shop>Continue shopping</button></dialog>
+<dialog id=detail aria-labelledby=pouchTitle><button class=close aria-label="Close pouch">×</button><img alt=""><h2 id=pouchTitle></h2><ul></ul><button class=shop>Shop the kit · $79.99</button></dialog></body></html>
